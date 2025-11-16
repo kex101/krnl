@@ -1,0 +1,31 @@
+{
+  "name": "krnl",
+  "version": "1.0.0",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "react-scripts build",
+    "electron-pack": "electron-builder"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "xterm": "^5.1.0"
+  },
+  "devDependencies": {
+    "electron": "^26.0.0",
+    "electron-builder": "^24.6.0",
+    "react-scripts": "^5.0.1"
+  },
+  "build": {
+    "appId": "com.krnl.app",
+    "files": [
+      "build/**/*",
+      "main.js",
+      "preload.js",
+      "public/**/*",
+      "src/**/*",
+      "assets/**/*"
+    ]
+  }
+}
